@@ -1,0 +1,6 @@
+column,impossible_zeros,pct_of_rows,treatment
+glucose,5,0.65,set to missing; median-imputed inside the model pipeline (train only)
+blood_pressure,35,4.56,set to missing; median-imputed inside the model pipeline (train only)
+skin_thickness,227,29.56,set to missing; median-imputed inside the model pipeline (train only)
+insulin,374,48.7,set to missing; median-imputed inside the model pipeline (train only)
+bmi,11,1.43,set to missing; median-imputed inside the model pipeline (train only)

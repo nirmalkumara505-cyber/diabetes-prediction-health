@@ -1,0 +1,5 @@
+model,cv_auc,cv_auc_sd,test_auc,auc_lo,auc_hi,avg_precision,brier
+Baseline (always predict prior),,,0.5,0.5,0.5,0.3506,0.2277
+Gradient Boosting,0.8286,0.02,0.817,0.7457,0.8817,0.6678,0.1663
+Logistic Regression,0.8404,0.0205,0.8154,0.7417,0.8757,0.6831,0.1703
+Random Forest,0.8376,0.0169,0.8074,0.7313,0.8746,0.6745,0.169

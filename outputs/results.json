@@ -1,0 +1,8 @@
+{
+  "n": 768,
+  "prevalence": 0.3489583333333333,
+  "final_model": "Logistic Regression",
+  "screening_threshold": 0.2945469609768003,
+  "test_auc": 0.8153703703703703,
+  "majority_baseline_accuracy": 0.6493506493506493
+}

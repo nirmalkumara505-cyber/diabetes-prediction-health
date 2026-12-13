@@ -1,0 +1,9 @@
+feature,n_used,median_no_diabetes,median_diabetes,uni_AUC,p_value,p_bonferroni
+glucose,763,107.0,140.0,0.79279,0.0,0.0
+insulin,394,102.5,169.5,0.73163,0.0,0.0
+bmi,757,30.1,34.3,0.68704,0.0,0.0
+age,768,27.0,36.0,0.68694,0.0,0.0
+skin_thickness,541,27.0,32.0,0.66251,0.0,0.0
+pregnancies,768,2.0,4.0,0.61951,0.0,0.0
+blood_pressure,733,70.0,74.5,0.60758,0.0,1e-05
+pedigree,768,0.336,0.449,0.6062,0.0,1e-05

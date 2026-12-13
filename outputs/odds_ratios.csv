@@ -1,0 +1,9 @@
+,odds_ratio_per_SD,ci_lo,ci_hi
+glucose,2.77,2.303,3.401
+bmi,1.786,1.459,2.166
+pregnancies,1.38,1.113,1.705
+pedigree,1.234,0.99,1.518
+age,1.171,0.956,1.446
+skin_thickness,1.07,0.889,1.3
+insulin,0.997,0.814,1.266
+blood_pressure,0.996,0.83,1.221
